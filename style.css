@@ -41,6 +41,52 @@ a {
     color: #f3eff3;
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label, button {
+    margin-top: 1em;
+}
+
+input, textarea, button {
+    color: #f3eff3;
+    background-color: #99727b;
+    max-width: 30em;
+}
+
+button {
+    margin-left: 10em;
+    max-width: 10em;
+}
+
+textarea {
+    min-height: 6em;
+}
+
+video {
+    float: right;
+    border: 1px #f3eff3 solid;
+    margin: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: left;
+    border: 1px #c1a9c1 solid;
+}
+
+th, td {
+  padding: 1em;
+  border: 1px #c1a9c1 solid;
+}
+
+.age-column {
+    min-width: 6em;
+}
+
 a:visited {
     color: hsl(300, 20%, 75%);
 }
